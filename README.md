@@ -49,8 +49,19 @@ Weekdays lag behind weekends by `7%–11%` every week, and mid-month weeks (Week
 **Why it matters:**
 `RT4` fills up fastest because of lower room rates, whereas `RT2` is our biggest revenue driver due to higher pricing (ADR)—so boosting occupancy in `RT2` and `RT3` will grow total revenue much faster than discounting `RT4`.
 
-
+### Chart 6: Booking % by Platform
 ![image alt](https://github.com/itsankit018/StayWise-Hospitality-Analytics-PowerBI/blob/eba6796db3422bf9100e368896c1feed873d7417/Chart06.png)
+
+**What we found:**
+
+**May & June:** Across all three months, booking shares barely shifted (moving by less than `0.3%`–`0.5%` between months). In May, **Others (`41.01%`)** and **MakeYourTrip (`19.97%`)** brought in over `60%` of all bookings, followed by **Logtrip (`10.97%`)**, **Direct Online (`9.83%`)**, **Tripster (`7.15%`)**, **Journey (`6.00%`)**, and **Direct Offline (`5.07%`)**. June followed the exact same pattern, with MakeYourTrip peaking slightly at `20.23%` and Others at `40.72%`.
+
+**July:** Platform distribution stayed almost identical—**Others (`41.00%`)**, **MakeYourTrip (`19.77%`)**, **Logtrip (`10.99%`)**, **Direct Online (`10.17%`)**, **Tripster (`7.08%`)**, **Journey (`6.07%`)**, and **Direct Offline (`4.92%`)**.
+
+**Why it matters:**
+Over `60%` of bookings depend on third-party OTAs (Others and MakeYourTrip), while Direct Online (`~10%`) and Direct Offline (`~5%`) contribute the least—meaning there is a big opportunity to grow direct bookings through targeted offers (first-time guest discounts, festive deals, and loyalty perks) and reduce OTA commission costs.
+
+
 
 ![image alt](https://github.com/itsankit018/StayWise-Hospitality-Analytics-PowerBI/blob/eba6796db3422bf9100e368896c1feed873d7417/Chart07.png)
 
