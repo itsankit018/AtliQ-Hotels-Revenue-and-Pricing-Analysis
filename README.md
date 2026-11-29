@@ -1,6 +1,10 @@
 # StayWise-Hospitality-Analytics-PowerBI
 Analyzed 3 months of hotel booking data in Power BI to find out why revenue and occupancy were dropping across 25 properties.
 
+### Dashboard:
+![image alt](https://github.com/itsankit018/StayWise-Hospitality-Analytics-PowerBI/blob/eba6796db3422bf9100e368896c1feed873d7417/Chart08.png)
+
+
 ### Chart 1: City-Level Performance (Revenue, Occupancy % & Rating)
 
 ![image alt](https://github.com/itsankit018/StayWise-Hospitality-Analytics-PowerBI/blob/0db0527fb9f12db52c689c4ed21b8bb2a5a9a84d/Chart01.png)
