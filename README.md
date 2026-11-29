@@ -24,8 +24,19 @@ Delhi consistently fills the most rooms and keeps guests happiest in both months
 ![image alt](https://github.com/itsankit018/StayWise-Hospitality-Analytics-PowerBI/blob/eba6796db3422bf9100e368896c1feed873d7417/Chart03.png)
 
 ![image alt](https://github.com/itsankit018/StayWise-Hospitality-Analytics-PowerBI/blob/eba6796db3422bf9100e368896c1feed873d7417/Chart04.png)
+### Chart 5: Revenue and Occupancy % by Room ID (`RT1`–`RT4`)
 
 ![image alt](https://github.com/itsankit018/StayWise-Hospitality-Analytics-PowerBI/blob/eba6796db3422bf9100e368896c1feed873d7417/Chart05.png)
+
+**What we found:**
+
+**May:** `RT2` generated the highest revenue (`191M`) despite mid-level occupancy (`58.35%`), followed by `RT3` (`157M` revenue, `58.26%` occupancy). On the other hand, `RT4` had the highest occupancy (`59.88%`) but earned lower revenue (`128M`), while `RT1` brought in the least revenue (`105M`) at `58.48%` occupancy.
+
+**July:** All four room categories saw roughly a `1%` drop in occupancy and a slight dip in revenue compared to May—`RT2` (`188M`, `57.12%`), `RT3` (`155M`, `57.28%`), `RT4` (`126M`, `58.82%`), and `RT1` (`104M`, `57.46%`). After the June dip, most categories recovered slightly in July, with `RT3` nudging just ahead of `RT2` in occupancy (`+0.16%`).
+
+**Why it matters:**
+`RT4` fills up fastest because of lower room rates, whereas `RT2` is our biggest revenue driver due to higher pricing (ADR)—so boosting occupancy in `RT2` and `RT3` will grow total revenue much faster than discounting `RT4`.
+
 
 ![image alt](https://github.com/itsankit018/StayWise-Hospitality-Analytics-PowerBI/blob/eba6796db3422bf9100e368896c1feed873d7417/Chart06.png)
 
