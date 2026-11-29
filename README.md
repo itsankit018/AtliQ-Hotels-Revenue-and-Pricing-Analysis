@@ -48,7 +48,7 @@ Higher occupancy, ADR, and Realisation directly drive higher RevPAR, and weekend
 ### Chart 4: Hotel Performance Summary (25 Properties Across 4 Cities)
 
 ![image alt](https://github.com/itsankit018/StayWise-Hospitality-Analytics-PowerBI/blob/eba6796db3422bf9100e368896c1feed873d7417/Chart04.png)
-
+![image alt](https://github.com/itsankit018/StayWise-Hospitality-Analytics-PowerBI/blob/eba6796db3422bf9100e368896c1feed873d7417/Chart07.png)
 **What we found:**
 
 **Overall (`All Months`):** Out of 25 hotels, only 4 properties reached the **Excellent** performance tier—three in Mumbai led by **Atliq Exotica (`16559`)** (`118M` revenue, `1,064K` RevPAR, `4.32` rating) and **Atliq Palace (`17563`)** (`102M` revenue), along with one in Bangalore, **Atliq Bay (`19562`)** (`82M` revenue, `933K` RevPAR, `4.28` rating). Meanwhile, **Needs Attention** properties split into two distinct issues: Hyderabad hotels like **Atliq Bay (`18562`)** and **Atliq City (`18560`)** maintained strong occupancy (`65%–66%`) and high guest ratings (`4.25+`) but earned low revenue due to low room rates (ADR `8.6K–9.4K`), whereas properties like **Atliq Seasons (`17564`, Mumbai)** and **Atliq Exotica (`18559`, Hyderabad)** suffered from poor ratings (`2.29–2.36`) and occupancy below `45%`.
@@ -86,7 +86,7 @@ Over `60%` of bookings depend on third-party OTAs (Others and MakeYourTrip), whi
 
 
 
-![image alt](https://github.com/itsankit018/StayWise-Hospitality-Analytics-PowerBI/blob/eba6796db3422bf9100e368896c1feed873d7417/Chart07.png)
+
 
 
 
