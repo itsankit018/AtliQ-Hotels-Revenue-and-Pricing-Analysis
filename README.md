@@ -31,7 +31,6 @@ Delhi consistently fills the most rooms and keeps guests happiest in both months
 
 ![image alt](https://github.com/itsankit018/StayWise-Hospitality-Analytics-PowerBI/blob/eba6796db3422bf9100e368896c1feed873d7417/Chart07.png)
 
-![image alt](https://github.com/itsankit018/StayWise-Hospitality-Analytics-PowerBI/blob/eba6796db3422bf9100e368896c1feed873d7417/Chart08.png)
 
 
 
