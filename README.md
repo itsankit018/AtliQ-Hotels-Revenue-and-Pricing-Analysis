@@ -19,7 +19,19 @@ Analyzed 3 months of hotel booking data in Power BI to find out why revenue and 
 Delhi consistently fills the most rooms and keeps guests happiest in both months, yet brings in the least revenue on every platform—showing that its low revenue comes from lower room rates (ADR) rather than weak demand.
 
 
+### Chart 2: Occupancy % by Week No and Day Type (Weekday vs. Weekend)
+
 ![image alt](https://github.com/itsankit018/StayWise-Hospitality-Analytics-PowerBI/blob/eba6796db3422bf9100e368896c1feed873d7417/Chart02.png)
+
+**What we found:**
+
+**May:** Weekends consistently beat weekdays across every week. In Week 19, weekend occupancy hit `67.01%` while weekdays trailed at `59.94%`. Occupancy dropped sharply in Week 21 (`55.36%` on weekends and `49.39%` on weekdays), bounced back in Week 22 (`67.19%` weekends, `59.63%` weekdays), and dipped again on weekdays in Week 23 (`52.52%`).
+
+**July:** A similar mid-month slump appeared in Weeks 30 and 31, where weekend occupancy fell to around `55%` and weekday occupancy dropped to `49%`[cite: 4, 5]. Performance recovered strongly in Week 32, climbing back to `65.31%`[cite: 4, 5].
+
+**Why it matters:**
+Weekdays lag behind weekends by `7%–11%` every week, and mid-month weeks (Weeks 21, 30, and 31) consistently pull weekday occupancy below `50%`[cite: 4, 5]—highlighting a clear opportunity for targeted mid-week and corporate booking offers.
+
 
 ![image alt](https://github.com/itsankit018/StayWise-Hospitality-Analytics-PowerBI/blob/eba6796db3422bf9100e368896c1feed873d7417/Chart03.png)
 
