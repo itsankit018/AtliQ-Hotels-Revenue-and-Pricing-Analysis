@@ -19,6 +19,7 @@ Analyzed 3 months of hotel booking data in Power BI to find out why revenue and 
 **Why it matters:**
 Delhi consistently fills the most rooms and keeps guests happiest in both months, yet brings in the least revenue on every platform—showing that its low revenue comes from lower room rates (ADR) rather than weak demand.
 
+<hr>
 
 ### Chart 2: Occupancy % by Week No and Day Type (Weekday vs. Weekend)
 
@@ -33,6 +34,8 @@ Delhi consistently fills the most rooms and keeps guests happiest in both months
 **Why it matters:**
 Weekdays lag behind weekends by `7%–11%` every week, and mid-month weeks (Weeks 21, 30, and 31) consistently pull weekday occupancy below `50%`[cite: 4, 5]—highlighting a clear opportunity for targeted mid-week and corporate booking offers.
 
+<hr>
+
 ### Chart 3: Weekday vs. Weekend Performance (Occupancy, ADR, Realisation, Revenue & RevPAR)
 
 ![image alt](https://github.com/itsankit018/StayWise-Hospitality-Analytics-PowerBI/blob/eba6796db3422bf9100e368896c1feed873d7417/Chart03.png)
@@ -45,6 +48,8 @@ Weekdays lag behind weekends by `7%–11%` every week, and mid-month weeks (Week
 
 **Why it matters:**
 Higher occupancy, ADR, and Realisation directly drive higher RevPAR, and weekends consistently deliver stronger per-room returns without needing price cuts—showing that lifting weekday occupancy (`55%–56%`) is the biggest lever to grow overall revenue.
+
+<hr>
 
 ### Chart 4: Hotel Performance Summary (25 Properties Across 4 Cities)
 
@@ -59,6 +64,8 @@ Higher occupancy, ADR, and Realisation directly drive higher RevPAR, and weekend
 **Why it matters:**
 Low-performing hotels do not share a single problem—high-occupancy, well-rated hotels in Hyderabad need gradual room rate (ADR) increases, while poorly rated properties like Atliq Seasons (`17564`) and Atliq Grands (`19558`) need immediate service and guest-experience fixes before raising prices.
 
+<hr>
+
 ### Chart 5: Revenue and Occupancy % by Room ID (`RT1`–`RT4`)
 
 ![image alt](https://github.com/itsankit018/StayWise-Hospitality-Analytics-PowerBI/blob/eba6796db3422bf9100e368896c1feed873d7417/Chart05.png)
@@ -71,6 +78,8 @@ Low-performing hotels do not share a single problem—high-occupancy, well-rated
 
 **Why it matters:**
 `RT4` fills up fastest because of lower room rates, whereas `RT2` is our biggest revenue driver due to higher pricing (ADR)—so boosting occupancy in `RT2` and `RT3` will grow total revenue much faster than discounting `RT4`.
+
+<hr>
 
 ### Chart 6: Booking % by Platform
 
@@ -85,7 +94,9 @@ Low-performing hotels do not share a single problem—high-occupancy, well-rated
 **Why it matters:**
 Over `60%` of bookings depend on third-party OTAs (Others and MakeYourTrip), while Direct Online (`~10%`) and Direct Offline (`~5%`) contribute the least—meaning there is a big opportunity to grow direct bookings through targeted offers (first-time guest discounts, festive deals, and loyalty perks) and reduce OTA commission costs.
 
+<hr>
 
+### Recommedation
 
 
 
