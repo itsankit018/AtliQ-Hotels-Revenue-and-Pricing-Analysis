@@ -3,8 +3,8 @@ Analyzed 3 months of hotel booking data in Power BI to find out why revenue and 
 
 ### Chart 1: City-Level Performance (Revenue, Occupancy % & Rating)
 
-![City-Level Performance]
-![image alt])(https://github.com/itsankit018/StayWise-Hospitality-Analytics-PowerBI/blob/0db0527fb9f12db52c689c4ed21b8bb2a5a9a84d/Chart01.png)
+![image alt](https://github.com/itsankit018/StayWise-Hospitality-Analytics-PowerBI/blob/0db0527fb9f12db52c689c4ed21b8bb2a5a9a84d/Chart01.png)
+
 **What we found:**
 
 **May:** Mumbai and Bangalore led total revenue, while Hyderabad (`0.11bn`) and Delhi (`0.10bn`) stayed at the bottom. Even with the lowest revenue, Delhi recorded the highest occupancy (`61.02%`) and best average rating (`3.8`), whereas Bangalore had the lowest rating (`3.4`). Across booking channels, Mumbai led on every platform—especially MakeYourTrip (`134M`) and Others (`0.27bn`)—while Delhi ranked last across all of them, including Direct Offline (`15M`).
