@@ -32,10 +32,32 @@ Delhi consistently fills the most rooms and keeps guests happiest in both months
 **Why it matters:**
 Weekdays lag behind weekends by `7%–11%` every week, and mid-month weeks (Weeks 21, 30, and 31) consistently pull weekday occupancy below `50%`[cite: 4, 5]—highlighting a clear opportunity for targeted mid-week and corporate booking offers.
 
+### Chart 3: Weekday vs. Weekend Performance (Occupancy, ADR, Realisation, Revenue & RevPAR)
 
 ![image alt](https://github.com/itsankit018/StayWise-Hospitality-Analytics-PowerBI/blob/eba6796db3422bf9100e368896c1feed873d7417/Chart03.png)
 
+**What we found:**
+
+**May:** Weekends outperformed weekdays across every per-room metric—occupancy jumped from `56.63%` to `64.07%`, ADR edged up from `12.68K` to `12.70K`, and Realisation rose from `69.8%` to `70.0%`, lifting weekend **RevPAR by `13.38%`** (`813.75K` vs. `717.80K` on weekdays). Weekday total revenue (`417M`) looks higher than weekend revenue (`165M`) only because a week has 5 weekdays compared to just 2 weekend days.
+
+**July:** After a dip across all metrics in June, July showed a steady recovery—especially on weekends, where total revenue jumped **`+22.42%`** compared to May (`202M` vs. `165M`), ADR rose to `12.78K`, and Realisation improved to `71.3%` (with occupancy at `62.42%` and RevPAR at `798.07K`). On weekdays, revenue (`371M` vs. `417M` in May) and occupancy (`55.09%`) dipped slightly, though ADR (`12.69K`) and Realisation (`70.2%`) held steady.
+
+**Why it matters:**
+Higher occupancy, ADR, and Realisation directly drive higher RevPAR, and weekends consistently deliver stronger per-room returns without needing price cuts—showing that lifting weekday occupancy (`55%–56%`) is the biggest lever to grow overall revenue.
+
+### Chart 4: Hotel Performance Summary (25 Properties Across 4 Cities)
+
 ![image alt](https://github.com/itsankit018/StayWise-Hospitality-Analytics-PowerBI/blob/eba6796db3422bf9100e368896c1feed873d7417/Chart04.png)
+
+**What we found:**
+
+**Overall (`All Months`):** Out of 25 hotels, only 4 properties reached the **Excellent** performance tier—three in Mumbai led by **Atliq Exotica (`16559`)** (`118M` revenue, `1,064K` RevPAR, `4.32` rating) and **Atliq Palace (`17563`)** (`102M` revenue), along with one in Bangalore, **Atliq Bay (`19562`)** (`82M` revenue, `933K` RevPAR, `4.28` rating). Meanwhile, **Needs Attention** properties split into two distinct issues: Hyderabad hotels like **Atliq Bay (`18562`)** and **Atliq City (`18560`)** maintained strong occupancy (`65%–66%`) and high guest ratings (`4.25+`) but earned low revenue due to low room rates (ADR `8.6K–9.4K`), whereas properties like **Atliq Seasons (`17564`, Mumbai)** and **Atliq Exotica (`18559`, Hyderabad)** suffered from poor ratings (`2.29–2.36`) and occupancy below `45%`.
+
+**City Filter (`Bangalore — May vs. July`):** Filtering specifically for Bangalore showed **Atliq Bay (`19562`)** leading the city in May (`28M` revenue, `949K` RevPAR, `66.73%` occupancy, `4.31` rating) and staying on top in July, while **Atliq Blu (`19561`)** held steady in the middle (`25M` in May, `24M` in July) and **Atliq Grands (`19558`)** lagged due to low ratings (`2.31`) and weak occupancy (`44%–45%`).
+
+**Why it matters:**
+Low-performing hotels do not share a single problem—high-occupancy, well-rated hotels in Hyderabad need gradual room rate (ADR) increases, while poorly rated properties like Atliq Seasons (`17564`) and Atliq Grands (`19558`) need immediate service and guest-experience fixes before raising prices.
+
 ### Chart 5: Revenue and Occupancy % by Room ID (`RT1`–`RT4`)
 
 ![image alt](https://github.com/itsankit018/StayWise-Hospitality-Analytics-PowerBI/blob/eba6796db3422bf9100e368896c1feed873d7417/Chart05.png)
@@ -50,6 +72,7 @@ Weekdays lag behind weekends by `7%–11%` every week, and mid-month weeks (Week
 `RT4` fills up fastest because of lower room rates, whereas `RT2` is our biggest revenue driver due to higher pricing (ADR)—so boosting occupancy in `RT2` and `RT3` will grow total revenue much faster than discounting `RT4`.
 
 ### Chart 6: Booking % by Platform
+
 ![image alt](https://github.com/itsankit018/StayWise-Hospitality-Analytics-PowerBI/blob/eba6796db3422bf9100e368896c1feed873d7417/Chart06.png)
 
 **What we found:**
