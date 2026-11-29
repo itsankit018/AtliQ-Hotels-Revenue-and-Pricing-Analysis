@@ -4,6 +4,7 @@ Analyzed 3 months of hotel booking data in Power BI to find out why revenue and 
 ### Dashboard:
 ![image alt](https://github.com/itsankit018/StayWise-Hospitality-Analytics-PowerBI/blob/eba6796db3422bf9100e368896c1feed873d7417/Chart08.png)
 
+<hr>
 
 ### Chart 1: City-Level Performance (Revenue, Occupancy % & Rating)
 
