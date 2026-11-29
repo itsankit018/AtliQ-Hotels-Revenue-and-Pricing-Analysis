@@ -3,7 +3,7 @@ Analyzed 3 months of hotel booking data in Power BI to find out why revenue and 
 
 ### Data Modeling & Table Relationships
 
-![image alt](https://github.com/itsankit018/StayWise-Hospitality-Analytics-PowerBI/blob/eba6796db3422bf9100e368896c1feed873d7417/Chart08.png)
+![image alt](https://github.com/itsankit018/StayWise-Hospitality-Analytics-PowerBI/blob/8fd271b526d390bcfafe221954e981ef3691f5db/Data%20Modeling.png)
 
 <hr>
 
