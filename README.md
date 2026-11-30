@@ -45,7 +45,23 @@ Insights and recommendations are provided on the following key areas:
 
 **May:** Mumbai and Bangalore led total revenue, while Hyderabad (`0.11bn`) and Delhi (`0.10bn`) stayed at the bottom. Even with the lowest revenue, Delhi recorded the highest occupancy (`61.02%`) and best average rating (`3.8`), whereas Bangalore had the lowest rating (`3.4`). Across booking channels, Mumbai led on every platform—especially MakeYourTrip (`134M`) and Others (`0.27bn`)—while Delhi ranked last across all of them, including Direct Offline (`15M`).
 
-**July:** City rankings stayed almost unchanged, with Mumbai (`0.22bn`) and Bangalore (`0.14bn`) leading, and Hyderabad (`0.11bn`) and Delhi (`0.10bn`) trailing[cite: 5]. Delhi again topped occupancy (`60.13%`) ahead of Hyderabad (`57.57%`), Mumbai (`57.55%`), and Bangalore (`55.33%`), while overall occupancy dipped by roughly `1%` to `57.45%`[cite: 5, 6].
+**July:** City rankings stayed almost unchanged, with Mumbai (`0.22bn`) and Bangalore (`0.14bn`) leading, and Hyderabad (`0.11bn`) and Delhi (`0.10bn`) trailing[city: 5]. Delhi again topped occupancy (`60.13%`) ahead of Hyderabad (`57.57%`), Mumbai (`57.55%`), and Bangalore (`55.33%`), while overall occupancy dipped by roughly `1%` to `57.45%`[city: 5, 6].
+
+**Custom Tooltip Deep-Dive (Brand Performance Across Cities):**
+
+**Atliq Bay:** Led strongly in **Bangalore** (`66.73%` occupancy, `949K` RevPAR) while **Hyderabad** maintained high occupancy (`65%–66%`) but posted low RevPAR due to a low ADR (`8.6K–9.4K`), with **Mumbai** (`[Occupancy%]`, `[ADR]`, `[RevPAR]`) and **Delhi** (`[Occupancy%]`, `[ADR]`, `[RevPAR]`) rounding out the brand's footprint.
+
+**Atliq Blu:** Performed strongest in **Mumbai** (`66.28%` occupancy, `14K` ADR, `945.25K` RevPAR) and **Delhi** (`65.78%` occupancy, `13K` ADR, `862.62K` RevPAR). **Hyderabad** matched their occupancy (`65.60%`) but posted the lowest RevPAR (`569.29K`) due to a `9K` ADR, while **Bangalore** held a `13K` ADR but lagged in RevPAR (`677.85K`) because occupancy fell to `53.29%`[cite: 1].
+
+**Atliq City:** **Bangalore** led with `898.95K` RevPAR (`65.65%` occupancy, `14K` ADR), ahead of **Mumbai** (`777.63K` RevPAR), where low occupancy (`53.14%`) held back a strong `15K` ADR. **Delhi** (`628.51K` RevPAR, `53.70%` occupancy, `12K` ADR) and **Hyderabad** (`608.37K` RevPAR, `66.19%` occupancy, `9K` ADR) trailed behind.
+
+**Atliq Exotica:** Dominated in **Mumbai** with `1.04M` RevPAR (`66.00%` occupancy, `16K` ADR), while **Bangalore** dropped to `698.77K` RevPAR due to weak occupancy (`53.83%` at `13K` ADR) and **Hyderabad** hit a low of `406.28K` RevPAR from both poor occupancy (`44.63%`) and a `9K` ADR.
+
+**Atliq Grands:** **Mumbai** (`796.36K` RevPAR, `53.67%` occupancy, `15K` ADR) and **Delhi** (`753.79K` RevPAR, `65.91%` occupancy, `11K` ADR) led the brand, with clear upside if Mumbai lifts occupancy and Delhi nudges up ADR. **Bangalore** (`553.58K` RevPAR, `44.40%` occupancy, `12K` ADR) and **Hyderabad** (`552.40K` RevPAR, `53.45%` occupancy, `10K` ADR) underperformed on both fronts.
+
+**Atliq Palace:** Achieved its highest return in **Mumbai** (`1.06M` RevPAR, `66.23%` occupancy, `16K` ADR), followed by **Delhi** (`828.09K` RevPAR), where strong occupancy (`66.40%`) was capped by a `12K` ADR. **Bangalore** (`667.83K` RevPAR, `53.49%` occupancy, `13K` ADR) suffered from low occupancy, and **Hyderabad** (`502.45K` RevPAR, `52.98%` occupancy, `9K` ADR) lagged on both occupancy and pricing.
+
+**Atliq Seasons:** Operating exclusively in **Mumbai**, it carried the highest ADR across all properties (`17K`), yet generated only `740.98K` RevPAR because occupancy sat at `44.62%`—making occupancy recovery its single biggest growth lever.
 
 **Why it matters:**
 Delhi consistently fills the most rooms and keeps guests happiest in both months, yet brings in the least revenue on every platform—showing that its low revenue comes from lower room rates (ADR) rather than weak demand.
