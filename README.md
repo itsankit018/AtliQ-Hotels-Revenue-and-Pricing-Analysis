@@ -26,6 +26,12 @@ Insights and recommendations are provided on the following key areas:
 
 <hr>
 
+### Home: 
+
+![image alt](https://github.com/itsankit018/StayWise-Hospitality-Analytics-PowerBI/blob/ba106b42ff418fd15cba0ee16359dfc7c4672cdf/Home.png)
+
+<hr>
+
 ### Dashboard:
 ![image alt](https://github.com/itsankit018/StayWise-Hospitality-Analytics-PowerBI/blob/eba6796db3422bf9100e368896c1feed873d7417/Chart08.png)
 
