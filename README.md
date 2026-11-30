@@ -48,14 +48,20 @@ Mumbai and Bangalore brought in the most revenue, while Hyderabad (0.11bn) and D
 #### July
 The ranking barely changed. Mumbai (0.22bn) and Bangalore (0.14bn) stayed on top, with Hyderabad (0.11bn) and Delhi (0.10bn) behind them. Delhi again had the highest occupancy (60.13%), followed by Hyderabad (57.57%), Mumbai (57.55%) and Bangalore (55.33%). Overall occupancy slipped by about 1% to 57.45%.
 
-#### Brand performance across cities (from the custom tooltip)
-  Atliq Bay: Strongest in Bangalore (66.73% occupancy, 949K RevPAR). Hyderabad had good occupancy (65-66%) but low RevPAR, because ADR was only 8.6K-9.4K.
-  Atliq Blu: Best in Mumbai (66.28% occupancy, 14K ADR, 945.25K RevPAR) and Delhi (65.78%, 13K ADR, 862.62K RevPAR). Hyderabad matched the occupancy (65.60%) but RevPAR was just 569.29K on a 9K ADR. Bangalore had a 13K ADR but occupancy of only 53.29%, so RevPAR stayed at 677.85K.
-  Atliq City: Bangalore led with 898.95K RevPAR (65.65% occupancy, 14K ADR). Mumbai had a strong 15K ADR but only 53.14% occupancy, giving 777.63K. Delhi (628.51K, 53.70%, 12K ADR) and Hyderabad (608.37K, 66.19%, 9K ADR) were behind.
-  Atliq Exotica: Best in Mumbai at 1.04M RevPAR (66.00% occupancy, 16K ADR). Bangalore dropped to 698.77K (53.83%, 13K ADR). Hyderabad was the weakest at 406.28K, with low occupancy (44.63%) and a 9K ADR.
-  Atliq Grands: Mumbai (796.36K RevPAR, 53.67% occupancy, 15K ADR) and Delhi (753.79K, 65.91%, 11K ADR) did best. Mumbai could gain from higher occupancy and Delhi from a slightly higher ADR. Bangalore (553.58K, 44.40%, 12K ADR) and Hyderabad (552.40K, 53.45%, 10K ADR) were weak on both occupancy and pricing.
-  Atliq Palace: Highest in Mumbai at 1.06M RevPAR (66.23%, 16K ADR), then Delhi at 828.09K, where good occupancy (66.40%) is held back by a 12K ADR. Bangalore (667.83K, 53.49%, 13K ADR) lost out on occupancy. Hyderabad (502.45K, 52.98%, 9K ADR) was low on both.
-  Atliq Seasons: Only in Mumbai. It has the highest ADR of all properties (17K), but occupancy is just 44.62%, so RevPAR is 740.98K. Filling more rooms is its biggest opportunity.
+#### **Custom Tooltip Deep-Dive (Brand Performance Across Cities)**
+  Atliq Bay: Strongest in Bangalore (66.73% occupancy, 949K RevPAR). Hyderabad had good occupancy (65-66%) but low RevPAR, because ADR was only   8.6K-9.4K.
+  
+  Atliq Blu: Best in Mumbai (66.28% occupancy, 14K ADR, 945.25K RevPAR) and Delhi (65.78%, 13K ADR, 862.62K RevPAR). Hyderabad matched the        occupancy (65.60%) but RevPAR was just 569.29K on a 9K ADR. Bangalore had a 13K ADR but occupancy of only 53.29%, so RevPAR stayed at 677.85K.
+  
+  Atliq City: Bangalore led with 898.95K RevPAR (65.65% occupancy, 14K ADR). Mumbai had a strong 15K ADR but only 53.14% occupancy, giving        777.63K. Delhi (628.51K, 53.70%, 12K ADR) and Hyderabad (608.37K, 66.19%, 9K ADR) were behind.
+  
+  Atliq Exotica: Best in Mumbai at 1.04M RevPAR (66.00% occupancy, 16K ADR). Bangalore dropped to 698.77K (53.83%, 13K ADR). Hyderabad was the    weakest at 406.28K, with low occupancy (44.63%) and a 9K ADR.
+  
+  Atliq Grands: Mumbai (796.36K RevPAR, 53.67% occupancy, 15K ADR) and Delhi (753.79K, 65.91%, 11K ADR) did best. Mumbai could gain from higher   occupancy and Delhi from a slightly higher ADR. Bangalore (553.58K, 44.40%, 12K ADR) and Hyderabad (552.40K, 53.45%, 10K ADR) were weak on      both occupancy and pricing.
+  
+  Atliq Palace: Highest in Mumbai at 1.06M RevPAR (66.23%, 16K ADR), then Delhi at 828.09K, where good occupancy (66.40%) is held back by a 12K   ADR. Bangalore (667.83K, 53.49%, 13K ADR) lost out on occupancy. Hyderabad (502.45K, 52.98%, 9K ADR) was low on both.
+  
+  Atliq Seasons: Only in Mumbai. It has the highest ADR of all properties (17K), but occupancy is just 44.62%, so RevPAR is 740.98K. Filling      more rooms is its biggest opportunity.
 
 #### Takeaway
 
