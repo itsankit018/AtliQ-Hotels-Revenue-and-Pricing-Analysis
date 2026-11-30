@@ -1,22 +1,20 @@
-# StayWise-Hospitality-Analytics-PowerBI
+f# StayWise Hospitality Analytics (Power BI)
 
 ## Business Problem
 
-A hotel chain operating 25 properties across Mumbai, Bangalore, Hyderabad, and Delhi was facing declining revenue and uneven occupancy across its hotels. Management lacked clear visibility into whether the revenue drop was caused by empty rooms, low room pricing, poor guest ratings, or weak booking channels—and needed a clear view of which properties, room categories, and days of the week required immediate action.
+A hotel chain with 25 properties across Mumbai, Bangalore, Hyderabad and Delhi was seeing its revenue fall, and occupancy was uneven from hotel to hotel. Management couldn't tell whether the drop came from empty rooms, low room rates, poor guest ratings or weak booking channels. They also wanted to know which properties, room categories and days of the week needed attention first.
 
-<hr> 
+<hr>
 
 ## Project Background
 
-This project analyzes hotel revenue and occupancy performance across 25 properties by looking at key factors across cities, room categories, booking platforms, and day types (weekdays vs. weekends). The analysis helps pinpoint why certain properties are losing revenue and supports practical pricing and occupancy recovery strategies.
+This project looks at revenue and occupancy for all 25 properties, broken down by city, room category, booking platform and day type (weekday vs. weekend). The goal is to find out why some hotels are losing revenue and what can be done about it.
 
-Insights and recommendations are provided on the following key areas:
+The analysis covers three areas:
 
-- **City & Property Performance:** Evaluated revenue, occupancy, ADR, and guest ratings across 4 cities and 25 hotels to identify top performers and underperforming properties.
-
-- **Booking & Day-Type Trends:** Analyzed weekly occupancy patterns and weekday vs. weekend behavior to uncover mid-month slumps and per-room revenue gaps.
-
-- **Room Category & Platform Analysis:** Examined booking share and revenue across room types (`RT1`–`RT4`) and booking channels to spot pricing opportunities and reduce third-party OTA dependency.
+- City and property performance: revenue, occupancy, ADR and guest ratings across 4 cities and 25 hotels, to see who is doing well and who isn't.
+- Booking and day-type trends: weekly occupancy and weekday vs. weekend behaviour, including the mid-month slump and the gap in per-room revenue.
+- Room category and platform analysis: booking share and revenue across room types (RT1 to RT4) and booking channels, to spot pricing opportunities and see how much the business depends on third-party OTAs.
 
 <hr>
 
@@ -26,45 +24,40 @@ Insights and recommendations are provided on the following key areas:
 
 <hr>
 
-### Home: 
+### Home
 
 ![image alt](https://github.com/itsankit018/StayWise-Hospitality-Analytics-PowerBI/blob/ba106b42ff418fd15cba0ee16359dfc7c4672cdf/Home.png)
 
 <hr>
 
-### Dashboard:
+### Dashboard
+
 ![image alt](https://github.com/itsankit018/StayWise-Hospitality-Analytics-PowerBI/blob/eba6796db3422bf9100e368896c1feed873d7417/Chart08.png)
 
 <hr>
 
-### Chart 1: City-Level Performance (Revenue, Occupancy % & Rating)
+### Chart 1: City-Level Performance (Revenue, Occupancy % and Rating)
 
 ![image alt](https://github.com/itsankit018/StayWise-Hospitality-Analytics-PowerBI/blob/0db0527fb9f12db52c689c4ed21b8bb2a5a9a84d/Chart01.png)
 
-**What we found:**
+#### May
+Mumbai and Bangalore brought in the most revenue, while Hyderabad (0.11bn) and Delhi (0.10bn) were at the bottom. Delhi is the interesting one: lowest revenue, but the highest occupancy (61.02%) and the best average rating (3.8). Bangalore had the lowest rating (3.4). Mumbai led on every booking platform, especially MakeYourTrip (134M) and Others (0.27bn), and Delhi was last on all of them, including Direct Offline (15M).
 
-**May:** Mumbai and Bangalore led total revenue, while Hyderabad (`0.11bn`) and Delhi (`0.10bn`) stayed at the bottom. Even with the lowest revenue, Delhi recorded the highest occupancy (`61.02%`) and best average rating (`3.8`), whereas Bangalore had the lowest rating (`3.4`). Across booking channels, Mumbai led on every platform—especially MakeYourTrip (`134M`) and Others (`0.27bn`)—while Delhi ranked last across all of them, including Direct Offline (`15M`).
+#### July
+The ranking barely changed. Mumbai (0.22bn) and Bangalore (0.14bn) stayed on top, with Hyderabad (0.11bn) and Delhi (0.10bn) behind them. Delhi again had the highest occupancy (60.13%), followed by Hyderabad (57.57%), Mumbai (57.55%) and Bangalore (55.33%). Overall occupancy slipped by about 1% to 57.45%.
 
-**July:** City rankings stayed almost unchanged, with Mumbai (`0.22bn`) and Bangalore (`0.14bn`) leading, and Hyderabad (`0.11bn`) and Delhi (`0.10bn`) trailing[city: 5]. Delhi again topped occupancy (`60.13%`) ahead of Hyderabad (`57.57%`), Mumbai (`57.55%`), and Bangalore (`55.33%`), while overall occupancy dipped by roughly `1%` to `57.45%`[city: 5, 6].
+#### Brand performance across cities (from the custom tooltip)
+- Atliq Bay: Strongest in Bangalore (66.73% occupancy, 949K RevPAR). Hyderabad had good occupancy (65-66%) but low RevPAR, because ADR was only 8.6K-9.4K.
+- Atliq Blu: Best in Mumbai (66.28% occupancy, 14K ADR, 945.25K RevPAR) and Delhi (65.78%, 13K ADR, 862.62K RevPAR). Hyderabad matched the occupancy (65.60%) but RevPAR was just 569.29K on a 9K ADR. Bangalore had a 13K ADR but occupancy of only 53.29%, so RevPAR stayed at 677.85K.
+- Atliq City: Bangalore led with 898.95K RevPAR (65.65% occupancy, 14K ADR). Mumbai had a strong 15K ADR but only 53.14% occupancy, giving 777.63K. Delhi (628.51K, 53.70%, 12K ADR) and Hyderabad (608.37K, 66.19%, 9K ADR) were behind.
+- Atliq Exotica: Best in Mumbai at 1.04M RevPAR (66.00% occupancy, 16K ADR). Bangalore dropped to 698.77K (53.83%, 13K ADR). Hyderabad was the weakest at 406.28K, with low occupancy (44.63%) and a 9K ADR.
+- Atliq Grands: Mumbai (796.36K RevPAR, 53.67% occupancy, 15K ADR) and Delhi (753.79K, 65.91%, 11K ADR) did best. Mumbai could gain from higher occupancy and Delhi from a slightly higher ADR. Bangalore (553.58K, 44.40%, 12K ADR) and Hyderabad (552.40K, 53.45%, 10K ADR) were weak on both occupancy and pricing.
+- Atliq Palace: Highest in Mumbai at 1.06M RevPAR (66.23%, 16K ADR), then Delhi at 828.09K, where good occupancy (66.40%) is held back by a 12K ADR. Bangalore (667.83K, 53.49%, 13K ADR) lost out on occupancy. Hyderabad (502.45K, 52.98%, 9K ADR) was low on both.
+- Atliq Seasons: Only in Mumbai. It has the highest ADR of all properties (17K), but occupancy is just 44.62%, so RevPAR is 740.98K. Filling more rooms is its biggest opportunity.
 
-#### **Custom Tooltip Deep-Dive (Brand Performance Across Cities)**
+#### Takeaway
 
-**Atliq Bay:** Led strongly in **Bangalore** (`66.73%` occupancy, `949K` RevPAR) while **Hyderabad** maintained high occupancy (`65%–66%`) but posted low RevPAR due to a low ADR (`8.6K–9.4K`), with **Mumbai** (`[Occupancy%]`, `[ADR]`, `[RevPAR]`) and **Delhi** (`[Occupancy%]`, `[ADR]`, `[RevPAR]`) rounding out the brand's footprint.
-
-**Atliq Blu:** Performed strongest in **Mumbai** (`66.28%` occupancy, `14K` ADR, `945.25K` RevPAR) and **Delhi** (`65.78%` occupancy, `13K` ADR, `862.62K` RevPAR). **Hyderabad** matched their occupancy (`65.60%`) but posted the lowest RevPAR (`569.29K`) due to a `9K` ADR, while **Bangalore** held a `13K` ADR but lagged in RevPAR (`677.85K`) because occupancy fell to `53.29%`[cite: 1].
-
-**Atliq City:** **Bangalore** led with `898.95K` RevPAR (`65.65%` occupancy, `14K` ADR), ahead of **Mumbai** (`777.63K` RevPAR), where low occupancy (`53.14%`) held back a strong `15K` ADR. **Delhi** (`628.51K` RevPAR, `53.70%` occupancy, `12K` ADR) and **Hyderabad** (`608.37K` RevPAR, `66.19%` occupancy, `9K` ADR) trailed behind.
-
-**Atliq Exotica:** Dominated in **Mumbai** with `1.04M` RevPAR (`66.00%` occupancy, `16K` ADR), while **Bangalore** dropped to `698.77K` RevPAR due to weak occupancy (`53.83%` at `13K` ADR) and **Hyderabad** hit a low of `406.28K` RevPAR from both poor occupancy (`44.63%`) and a `9K` ADR.
-
-**Atliq Grands:** **Mumbai** (`796.36K` RevPAR, `53.67%` occupancy, `15K` ADR) and **Delhi** (`753.79K` RevPAR, `65.91%` occupancy, `11K` ADR) led the brand, with clear upside if Mumbai lifts occupancy and Delhi nudges up ADR. **Bangalore** (`553.58K` RevPAR, `44.40%` occupancy, `12K` ADR) and **Hyderabad** (`552.40K` RevPAR, `53.45%` occupancy, `10K` ADR) underperformed on both fronts.
-
-**Atliq Palace:** Achieved its highest return in **Mumbai** (`1.06M` RevPAR, `66.23%` occupancy, `16K` ADR), followed by **Delhi** (`828.09K` RevPAR), where strong occupancy (`66.40%`) was capped by a `12K` ADR. **Bangalore** (`667.83K` RevPAR, `53.49%` occupancy, `13K` ADR) suffered from low occupancy, and **Hyderabad** (`502.45K` RevPAR, `52.98%` occupancy, `9K` ADR) lagged on both occupancy and pricing.
-
-**Atliq Seasons:** Operating exclusively in **Mumbai**, it carried the highest ADR across all properties (`17K`), yet generated only `740.98K` RevPAR because occupancy sat at `44.62%`—making occupancy recovery its single biggest growth lever.
-
-**Why it matters:**
-Delhi consistently fills the most rooms and keeps guests happiest in both months, yet brings in the least revenue on every platform—showing that its low revenue comes from lower room rates (ADR) rather than weak demand.
+Delhi fills the most rooms and has the happiest guests in both months, yet it earns the least on every platform. So its problem is room rates, not demand.
 
 <hr>
 
@@ -72,29 +65,31 @@ Delhi consistently fills the most rooms and keeps guests happiest in both months
 
 ![image alt](https://github.com/itsankit018/StayWise-Hospitality-Analytics-PowerBI/blob/eba6796db3422bf9100e368896c1feed873d7417/Chart02.png)
 
-**What we found:**
+#### May
+Weekends beat weekdays in every week. In Week 19, weekend occupancy was 67.01% against 59.94% on weekdays. Week 21 saw a sharp drop (55.36% weekends, 49.39% weekdays). Week 22 bounced back (67.19% and 59.63%), and weekdays fell again in Week 23 to 52.52%.
 
-**May:** Weekends consistently beat weekdays across every week. In Week 19, weekend occupancy hit `67.01%` while weekdays trailed at `59.94%`. Occupancy dropped sharply in Week 21 (`55.36%` on weekends and `49.39%` on weekdays), bounced back in Week 22 (`67.19%` weekends, `59.63%` weekdays), and dipped again on weekdays in Week 23 (`52.52%`).
+#### July
+The same mid-month slump showed up in Weeks 30 and 31, with weekends around 55% and weekdays around 49%. Week 32 recovered strongly, climbing back to 65.31%.
 
-**July:** A similar mid-month slump appeared in Weeks 30 and 31, where weekend occupancy fell to around `55%` and weekday occupancy dropped to `49%`[cite: 4, 5]. Performance recovered strongly in Week 32, climbing back to `65.31%`[cite: 4, 5].
+#### Takeaway
 
-**Why it matters:**
-Weekdays lag behind weekends by `7%–11%` every week, and mid-month weeks (Weeks 21, 30, and 31) consistently pull weekday occupancy below `50%`[cite: 4, 5]—highlighting a clear opportunity for targeted mid-week and corporate booking offers.
+Weekdays trail weekends in every week, and in the slow weeks (21, 30 and 31) weekday occupancy drops below 50%. That is the clearest gap to go after with mid-week and corporate offers.
 
 <hr>
 
-### Chart 3: Weekday vs. Weekend Performance (Occupancy, ADR, Realisation, Revenue & RevPAR)
+### Chart 3: Weekday vs. Weekend Performance (Occupancy, ADR, Realisation, Revenue and RevPAR)
 
 ![image alt](https://github.com/itsankit018/StayWise-Hospitality-Analytics-PowerBI/blob/eba6796db3422bf9100e368896c1feed873d7417/Chart03.png)
 
-**What we found:**
+#### May
+Weekends did better on every per-room metric. Occupancy went from 56.63% to 64.07%, ADR from 12.68K to 12.70K, and Realisation from 69.8% to 70.0%. That makes weekend RevPAR 13.38% higher (813.75K vs. 717.80K). Weekday total revenue (417M) looks bigger than weekend revenue (165M), but that's only because there are 5 weekdays in a week and 2 weekend days.
 
-**May:** Weekends outperformed weekdays across every per-room metric—occupancy jumped from `56.63%` to `64.07%`, ADR edged up from `12.68K` to `12.70K`, and Realisation rose from `69.8%` to `70.0%`, lifting weekend **RevPAR by `13.38%`** (`813.75K` vs. `717.80K` on weekdays). Weekday total revenue (`417M`) looks higher than weekend revenue (`165M`) only because a week has 5 weekdays compared to just 2 weekend days.
+#### July
+After a dip in June, July was a steady recovery, mostly on weekends. Weekend revenue rose 22.42% over May (202M vs. 165M), with ADR at 12.78K, Realisation at 71.3%, occupancy at 62.42% and RevPAR at 798.07K. Weekdays slipped a little: revenue 371M (417M in May) and occupancy 55.09%, while ADR (12.69K) and Realisation (70.2%) stayed steady.
 
-**July:** After a dip across all metrics in June, July showed a steady recovery—especially on weekends, where total revenue jumped **`+22.42%`** compared to May (`202M` vs. `165M`), ADR rose to `12.78K`, and Realisation improved to `71.3%` (with occupancy at `62.42%` and RevPAR at `798.07K`). On weekdays, revenue (`371M` vs. `417M` in May) and occupancy (`55.09%`) dipped slightly, though ADR (`12.69K`) and Realisation (`70.2%`) held steady.
+#### Takeaway
 
-**Why it matters:**
-Higher occupancy, ADR, and Realisation directly drive higher RevPAR, and weekends consistently deliver stronger per-room returns without needing price cuts—showing that lifting weekday occupancy (`55%–56%`) is the biggest lever to grow overall revenue.
+Weekends already earn more per room without any price cuts. The bigger opportunity is weekday occupancy, which sits at only 55-56%.
 
 <hr>
 
@@ -102,29 +97,37 @@ Higher occupancy, ADR, and Realisation directly drive higher RevPAR, and weekend
 
 ![image alt](https://github.com/itsankit018/StayWise-Hospitality-Analytics-PowerBI/blob/eba6796db3422bf9100e368896c1feed873d7417/Chart04.png)
 ![image alt](https://github.com/itsankit018/StayWise-Hospitality-Analytics-PowerBI/blob/eba6796db3422bf9100e368896c1feed873d7417/Chart07.png)
-**What we found:**
 
-**Overall (`All Months`):** Out of 25 hotels, only 4 properties reached the **Excellent** performance tier—three in Mumbai led by **Atliq Exotica (`16559`)** (`118M` revenue, `1,064K` RevPAR, `4.32` rating) and **Atliq Palace (`17563`)** (`102M` revenue), along with one in Bangalore, **Atliq Bay (`19562`)** (`82M` revenue, `933K` RevPAR, `4.28` rating). Meanwhile, **Needs Attention** properties split into two distinct issues: Hyderabad hotels like **Atliq Bay (`18562`)** and **Atliq City (`18560`)** maintained strong occupancy (`65%–66%`) and high guest ratings (`4.25+`) but earned low revenue due to low room rates (ADR `8.6K–9.4K`), whereas properties like **Atliq Seasons (`17564`, Mumbai)** and **Atliq Exotica (`18559`, Hyderabad)** suffered from poor ratings (`2.29–2.36`) and occupancy below `45%`.
+#### Overall (all months)
+Only 4 of the 25 hotels reach the Excellent tier. Three are in Mumbai, led by Atliq Exotica (16559) with 118M revenue, 1,064K RevPAR and a 4.32 rating, and Atliq Palace (17563) with 102M revenue. The fourth is Atliq Bay (19562) in Bangalore, with 82M revenue, 933K RevPAR and a 4.28 rating.
 
-**City Filter (`Bangalore — May vs. July`):** Filtering specifically for Bangalore showed **Atliq Bay (`19562`)** leading the city in May (`28M` revenue, `949K` RevPAR, `66.73%` occupancy, `4.31` rating) and staying on top in July, while **Atliq Blu (`19561`)** held steady in the middle (`25M` in May, `24M` in July) and **Atliq Grands (`19558`)** lagged due to low ratings (`2.31`) and weak occupancy (`44%–45%`).
+The hotels that Need Attention have two different problems:
 
-**Why it matters:**
-Low-performing hotels do not share a single problem—high-occupancy, well-rated hotels in Hyderabad need gradual room rate (ADR) increases, while poorly rated properties like Atliq Seasons (`17564`) and Atliq Grands (`19558`) need immediate service and guest-experience fixes before raising prices.
+- Good demand, low rates: Hyderabad's Atliq Bay (18562) and Atliq City (18560) have strong occupancy (65-66%) and good ratings (4.25+), but earn little because ADR is only 8.6K-9.4K.
+- Poor guest experience: Atliq Seasons (17564, Mumbai) and Atliq Exotica (18559, Hyderabad) have ratings of 2.29-2.36 and occupancy below 45%.
+
+#### Bangalore, May vs. July
+Atliq Bay (19562) led the city in May (28M revenue, 949K RevPAR, 66.73% occupancy, 4.31 rating) and stayed on top in July. Atliq Blu (19561) held steady in the middle (25M in May, 24M in July). Atliq Grands (19558) lagged because of a low rating (2.31) and weak occupancy (44-45%).
+
+#### Takeaway
+
+The weak hotels don't all have the same problem. Well-rated Hyderabad hotels need gradual rate increases, while Atliq Seasons (17564) and Atliq Grands (19558) need service fixes before any price changes.
 
 <hr>
 
-### Chart 5: Revenue and Occupancy % by Room ID (`RT1`–`RT4`)
+### Chart 5: Revenue and Occupancy % by Room ID (RT1 to RT4)
 
 ![image alt](https://github.com/itsankit018/StayWise-Hospitality-Analytics-PowerBI/blob/eba6796db3422bf9100e368896c1feed873d7417/Chart05.png)
 
-**What we found:**
+#### May
+RT2 earned the most (191M) at mid-level occupancy (58.35%), followed by RT3 (157M, 58.26%). RT4 had the highest occupancy (59.88%) but only 128M in revenue, and RT1 earned the least (105M, 58.48%).
 
-**May:** `RT2` generated the highest revenue (`191M`) despite mid-level occupancy (`58.35%`), followed by `RT3` (`157M` revenue, `58.26%` occupancy). On the other hand, `RT4` had the highest occupancy (`59.88%`) but earned lower revenue (`128M`), while `RT1` brought in the least revenue (`105M`) at `58.48%` occupancy.
+#### July
+All four categories lost about 1% occupancy and a little revenue compared to May: RT2 (188M, 57.12%), RT3 (155M, 57.28%), RT4 (126M, 58.82%) and RT1 (104M, 57.46%). RT3 edged ahead of RT2 on occupancy by 0.16%.
 
-**July:** All four room categories saw roughly a `1%` drop in occupancy and a slight dip in revenue compared to May—`RT2` (`188M`, `57.12%`), `RT3` (`155M`, `57.28%`), `RT4` (`126M`, `58.82%`), and `RT1` (`104M`, `57.46%`). After the June dip, most categories recovered slightly in July, with `RT3` nudging just ahead of `RT2` in occupancy (`+0.16%`).
+#### Takeaway
 
-**Why it matters:**
-`RT4` fills up fastest because of lower room rates, whereas `RT2` is our biggest revenue driver due to higher pricing (ADR)—so boosting occupancy in `RT2` and `RT3` will grow total revenue much faster than discounting `RT4`.
+RT4 fills up fastest because it is priced lower, while RT2 is the biggest earner because of its higher ADR. Raising occupancy in RT2 and RT3 will do more for revenue than discounting RT4.
 
 <hr>
 
@@ -132,22 +135,45 @@ Low-performing hotels do not share a single problem—high-occupancy, well-rated
 
 ![image alt](https://github.com/itsankit018/StayWise-Hospitality-Analytics-PowerBI/blob/eba6796db3422bf9100e368896c1feed873d7417/Chart06.png)
 
-**What we found:**
+#### May and June
+Booking shares hardly moved between months (less than 0.5%). In May, Others (41.01%) and MakeYourTrip (19.97%) together made up over 60% of bookings, followed by Logtrip (10.97%), Direct Online (9.83%), Tripster (7.15%), Journey (6.00%) and Direct Offline (5.07%). June looked almost the same, with MakeYourTrip at 20.23% and Others at 40.72%.
 
-**May & June:** Across all three months, booking shares barely shifted (moving by less than `0.3%`–`0.5%` between months). In May, **Others (`41.01%`)** and **MakeYourTrip (`19.97%`)** brought in over `60%` of all bookings, followed by **Logtrip (`10.97%`)**, **Direct Online (`9.83%`)**, **Tripster (`7.15%`)**, **Journey (`6.00%`)**, and **Direct Offline (`5.07%`)**. June followed the exact same pattern, with MakeYourTrip peaking slightly at `20.23%` and Others at `40.72%`.
+#### July
+Again almost identical: Others 41.00%, MakeYourTrip 19.77%, Logtrip 10.99%, Direct Online 10.17%, Tripster 7.08%, Journey 6.07% and Direct Offline 4.92%.
 
-**July:** Platform distribution stayed almost identical—**Others (`41.00%`)**, **MakeYourTrip (`19.77%`)**, **Logtrip (`10.99%`)**, **Direct Online (`10.17%`)**, **Tripster (`7.08%`)**, **Journey (`6.07%`)**, and **Direct Offline (`4.92%`)**.
+#### Takeaway
 
-**Why it matters:**
-Over `60%` of bookings depend on third-party OTAs (Others and MakeYourTrip), while Direct Online (`~10%`) and Direct Offline (`~5%`) contribute the least—meaning there is a big opportunity to grow direct bookings through targeted offers (first-time guest discounts, festive deals, and loyalty perks) and reduce OTA commission costs.
+More than 60% of bookings come from third-party OTAs, while Direct Online (~10%) and Direct Offline (~5%) are the smallest channels. Direct offers like first-time guest discounts, festive deals and loyalty perks could bring in more direct bookings and cut commission costs.
 
 <hr>
 
-### Recommedation
+## Recommendations
 
+These are the main actions I'd suggest for AtliQ Hotels, roughly in order of priority.
 
+### 1. Adjust pricing market by market
 
+| Market / Property | Occupancy | ADR | Suggested action |
+|---|---|---|---|
+| Delhi | ~60% | 11K-13K | Raise rates 5-10% gradually |
+| Hyderabad (Atliq Blu, Atliq City) | 65-66% | 9K | Raise rates 5-10% gradually |
+| Atliq Seasons | 44.62% | 17K | Fill rooms first, revisit price later |
+| Atliq City, Mumbai | 53.14% | 15K | Fill rooms first, revisit price later |
 
+Delhi and Hyderabad have strong demand but low rates, so there is room to grow RevPAR. Atliq Seasons and Atliq City Mumbai already charge high rates, so occupancy comes first there.
 
+### 2. Fix service at the low-rated hotels
 
+Atliq Seasons (17564) and Atliq Grands (19558) both have ratings below 2.5, along with weak occupancy and ADR. Housekeeping, staff behaviour and on-time service need attention first, along with replying to guest reviews. Rates should stay where they are until ratings are back above 3.5.
 
+### 3. Encourage longer stays
+
+Guests stay only 2.74 nights on average. Discounts for stays of 4+ nights and simple staycation packages could extend stays and raise revenue per booking.
+
+### 4. Use dynamic pricing and fill the slow weeks
+
+Weekends already earn 13.38% more RevPAR than weekdays, so prices should move up on peak weekends. In the slow mid-month weeks (21, 30 and 31), when weekday occupancy falls below 50%, targeted deals and corporate or small group events can help fill rooms.
+
+### 5. Bring more bookings direct
+
+Over 60% of bookings come through third-party platforms (Others 41%, MakeYourTrip ~20%). A simple loyalty program with member-only perks could pull repeat guests to book direct. Tie-ups with tour planners could also grow group bookings, which are only about 5% through Direct Offline today.
