@@ -1,9 +1,22 @@
 # StayWise-Hospitality-Analytics-PowerBI
-Analyzed 3 months of hotel booking data in Power BI to find out why revenue and occupancy were dropping across 25 properties.
 
 ## Business Problem
 
 A hotel chain operating 25 properties across Mumbai, Bangalore, Hyderabad, and Delhi was facing declining revenue and uneven occupancy across its hotels. Management lacked clear visibility into whether the revenue drop was caused by empty rooms, low room pricing, poor guest ratings, or weak booking channels—and needed a clear view of which properties, room categories, and days of the week required immediate action.
+
+<hr>
+
+## Project Background
+
+This project analyzes hotel revenue and occupancy performance across 25 properties by looking at key factors across cities, room categories, booking platforms, and day types (weekdays vs. weekends). The analysis helps pinpoint why certain properties are losing revenue and supports practical pricing and occupancy recovery strategies.
+
+Insights and recommendations are provided on the following key areas:
+
+- **City & Property Performance:** Evaluated revenue, occupancy, ADR, and guest ratings across 4 cities and 25 hotels to identify top performers and underperforming properties.
+
+- **Booking & Day-Type Trends:** Analyzed weekly occupancy patterns and weekday vs. weekend behavior to uncover mid-month slumps and per-room revenue gaps.
+
+- **Room Category & Platform Analysis:** Examined booking share and revenue across room types (`RT1`–`RT4`) and booking channels to spot pricing opportunities and reduce third-party OTA dependency.
 
 <hr>
 
