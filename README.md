@@ -47,7 +47,7 @@ Insights and recommendations are provided on the following key areas:
 
 **July:** City rankings stayed almost unchanged, with Mumbai (`0.22bn`) and Bangalore (`0.14bn`) leading, and Hyderabad (`0.11bn`) and Delhi (`0.10bn`) trailing[city: 5]. Delhi again topped occupancy (`60.13%`) ahead of Hyderabad (`57.57%`), Mumbai (`57.55%`), and Bangalore (`55.33%`), while overall occupancy dipped by roughly `1%` to `57.45%`[city: 5, 6].
 
-**Custom Tooltip Deep-Dive (Brand Performance Across Cities):**
+#### **Custom Tooltip Deep-Dive (Brand Performance Across Cities)**
 
 **Atliq Bay:** Led strongly in **Bangalore** (`66.73%` occupancy, `949K` RevPAR) while **Hyderabad** maintained high occupancy (`65%–66%`) but posted low RevPAR due to a low ADR (`8.6K–9.4K`), with **Mumbai** (`[Occupancy%]`, `[ADR]`, `[RevPAR]`) and **Delhi** (`[Occupancy%]`, `[ADR]`, `[RevPAR]`) rounding out the brand's footprint.
 
