@@ -1,8 +1,8 @@
-f# StayWise Hospitality Analytics (Power BI)
+# AtliQ Hotels Revenue & Occupancy Analytics
 
 ## Business Problem
 
-A hotel chain with 25 properties across Mumbai, Bangalore, Hyderabad and Delhi was seeing its revenue fall, and occupancy was uneven from hotel to hotel. Management couldn't tell whether the drop came from empty rooms, low room rates, poor guest ratings or weak booking channels. They also wanted to know which properties, room categories and days of the week needed attention first.
+AtliQ Hotels runs 25 properties across Mumbai, Bangalore, Hyderabad, and Delhi, and its revenue and occupancy were slipping unevenly from hotel to hotel. The leadership team could not clearly tell what was driving the drop—empty rooms, low room rates, poor guest ratings, or heavy reliance on third-party booking sites—so they needed a simple way to see which hotels, room types, and days of the week needed attention first.
 
 <hr>
 
@@ -12,11 +12,13 @@ This project looks at revenue and occupancy for all 25 properties, broken down b
 
 The analysis covers three areas:
 
- City and property performance: revenue, occupancy, ADR and guest ratings across 4 cities and 25 hotels, to see who is doing well and who isn't.
+ - City and property performance: revenue, occupancy, ADR and guest ratings across 4 cities and 25 hotels, to see who is doing well and who  
+  isn't.
  
- Booking and day-type trends: weekly occupancy and weekday vs. weekend behaviour, including the mid-month slump and the gap in per-room revenue.
+ - Booking and day-type trends: weekly occupancy and weekday vs. weekend behaviour, including the mid-month slump and the gap in per-room
+   revenue.
  
- Room category and platform analysis: booking share and revenue across room types (RT1 to RT4) and booking channels, to spot pricing opportunities and see how much the business depends on third-party OTAs.
+ - Room category and platform analysis: booking share and revenue across room types (RT1 to RT4) and booking channels, to spot pricing             opportunities and see how much the business depends on third-party OTAs.
 
 <hr>
 
