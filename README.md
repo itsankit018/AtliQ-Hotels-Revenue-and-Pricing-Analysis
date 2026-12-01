@@ -7,7 +7,6 @@ AtliQ Hotels runs 25 properties across Mumbai, Bangalore, Hyderabad, and Delhi, 
 <hr>
 
 ## Project Background
-
 This project looks at revenue and occupancy for all 25 properties, broken down by city, room category, booking platform and day type (weekday vs. weekend). The goal is to find out why some hotels are losing revenue and what can be done about it.
 
 The analysis covers three areas:
