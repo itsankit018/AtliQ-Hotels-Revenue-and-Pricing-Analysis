@@ -11,7 +11,7 @@ This project looks at revenue and occupancy for all 25 properties, broken down b
 
 The analysis covers three areas:
 
-### 1. City and property performance: revenue, occupancy, ADR and guest ratings across 4 cities and 25 hotels, to see who is doing well and who        isn't.
+### 1.                                                                                                                                              City and property performance: revenue, occupancy, ADR and guest ratings across 4 cities and 25 hotels, to see who is doing well and who        isn't.
  
  ### 2. Booking and day-type trends: weekly occupancy and weekday vs. weekend behaviour, including the mid-month slump and the gap in per-room          revenue.
  
