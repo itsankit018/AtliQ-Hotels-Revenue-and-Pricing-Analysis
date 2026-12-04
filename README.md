@@ -19,6 +19,16 @@ The analysis covers three areas:
 
 <hr>
 
+## 🛠️ Tech Stack
+
+The dashboard was built using the following tools and technologies:
+- 📊 **Power BI Desktop** – Main data visualization platform used for interactive revenue and pricing report creation.
+- 📂 **Power Query** – Data transformation and cleaning layer used for reshaping raw hospitality booking and property datasets.
+- 🧠 **DAX (Data Analysis Expressions)** – Used for hospitality KPI measures (`RevPAR`, `ADR`, `Occupancy %`, `Realisation %`, `Average LOS`), dynamic visuals, and conditional formatting logic.
+- 📝 **Data Modeling (Star Schema)** – Established relationships across booking fact tables and property, room, city, and date dimension tables to enable cross-filtering and aggregation.
+
+<hr>
+
 ### Data Modeling & Table Relationships
 
 ![image alt](https://github.com/itsankit018/StayWise-Hospitality-Analytics-PowerBI/blob/8fd271b526d390bcfafe221954e981ef3691f5db/Data%20Modeling.png)
